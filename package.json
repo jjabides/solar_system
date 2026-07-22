@@ -1,0 +1,30 @@
+{
+  "name": "game_dev_practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
+    "@gltf-transform/cli": "^4.4.0",
+    "@gltf-transform/core": "^4.4.0",
+    "@gltf-transform/extensions": "^4.4.0",
+    "@gltf-transform/functions": "^4.4.0",
+    "augmented-ui": "^2.0.0",
+    "draco3d": "^1.5.7",
+    "draco3dgltf": "^1.5.7",
+    "mersennetwister": "^0.2.3",
+    "meshline": "^3.3.1",
+    "three": "^0.184.0",
+    "tweakpane": "^4.0.5",
+    "vite": "^6.4.3",
+    "vite-plugin-glsl": "^1.6.0"
+  }
+}
